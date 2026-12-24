@@ -35,7 +35,8 @@ jobs:
         run: |
           mkdir -p _site
           cp *.html robots.txt content.json _site/
-          cp -r assets admin _site/
+          cp -r assets _site/
+          if [ -d admin ]; then cp -r admin _site/; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
