@@ -3,6 +3,7 @@ import json
 import re
 import urllib.request
 import urllib.parse
+import urllib.error
 import datetime
 import time
 from pathlib import Path
@@ -96,10 +97,16 @@ def sync(data, config, get=fetch):
         if not doi.startswith('10.') or '/' not in doi:
             continue
 
-        m = get(
-            'https://api.crossref.org/works/'
-            + urllib.parse.quote(doi, safe='')
-        )['message']
+                try:
+            m = get(
+                'https://api.crossref.org/works/'
+                + urllib.parse.quote(doi, safe='')
+            )['message']
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                print(f'Skipping DOI not found: {doi}')
+                continue
+            raise
 
         time.sleep(0.1)
 
