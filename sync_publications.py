@@ -93,11 +93,11 @@ def sync(data, config, get=fetch):
 
     added = []
 
-    for doi in sorted(candidates - known - blocked):
+        for doi in sorted(candidates - known - blocked):
         if not doi.startswith('10.') or '/' not in doi:
             continue
 
-                try:
+        try:
             m = get(
                 'https://api.crossref.org/works/'
                 + urllib.parse.quote(doi, safe='')
