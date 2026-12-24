@@ -1,0 +1,446 @@
+{
+  "site": {
+    "name": "Ning Song Research Group",
+    "institution": "UNSW Sydney",
+    "school": "School of Photovoltaic and Renewable Energy Engineering",
+    "tagline": "Materials, devices and ideas for the next generation of solar energy.",
+    "email": "n.song@unsw.edu.au",
+    "pi_profile": "https://www.unsw.edu.au/staff/ning-song",
+    "publications_url": "https://research.unsw.edu.au/people/dr-ning-song/publications?type=journalarticles",
+    "portrait_url": "https://api.research.unsw.edu.au/sites/default/files/images/profile/WechatIMG264.jpg"
+  },
+  "members": [
+    {
+      "name": "Ning Song",
+      "role": "Principal Investigator",
+      "category": "pi",
+      "label": "Senior Lecturer",
+      "link": "https://www.unsw.edu.au/staff/ning-song"
+    },
+    {
+      "name": "Shuo Deng",
+      "role": "Postdoctoral Researcher",
+      "category": "postdoc"
+    },
+    {
+      "name": "Lizhi Sun",
+      "role": "PhD Candidate",
+      "category": "phd"
+    },
+    {
+      "name": "Zichen Wang",
+      "role": "PhD Candidate",
+      "category": "phd"
+    },
+    {
+      "name": "Yihao Zhou",
+      "role": "PhD Candidate",
+      "category": "phd"
+    },
+    {
+      "name": "Hang Su",
+      "role": "Master's Thesis Student",
+      "category": "master"
+    },
+    {
+      "name": "Kaiquan Xu",
+      "role": "Master's Thesis Student",
+      "category": "master"
+    },
+    {
+      "name": "Yalun Cai",
+      "role": "PhD Graduate",
+      "category": "alumni_phd"
+    },
+    {
+      "name": "Yuhao Cheng",
+      "role": "PhD Graduate",
+      "category": "alumni_phd"
+    },
+    {
+      "name": "Weiqiang Zhan",
+      "role": "Master's Graduate",
+      "category": "alumni_master"
+    },
+    {
+      "name": "Xuanzheng Zhao",
+      "role": "Master's Graduate",
+      "category": "alumni_master"
+    }
+  ],
+  "research": [
+    {
+      "id": "silicon",
+      "index": "01",
+      "title": "High-efficiency silicon solar cells",
+      "short": "Passivated contacts, TOPCon and back-contact architectures to improve performance and manufacturing potential.",
+      "detail": "We study device structures, optical and electrical losses, passivating contacts, and process integration for high-performance silicon photovoltaics. Research includes TOPCon architectures, poly-Si/SiOₓ interfaces and emerging back-contact concepts.",
+      "topics": [
+        "TOPCon and passivated contacts",
+        "Back-contact solar cells",
+        "Optical and electrical loss analysis"
+      ],
+      "image": "research-silicon.svg"
+    },
+    {
+      "id": "metallisation",
+      "index": "02",
+      "title": "Low-silver and silver-free metallisation",
+      "short": "Developing practical electrode materials and printing approaches for more resource-efficient solar cells.",
+      "detail": "Our work examines silver-lean conductive pastes, printed aluminium contacts, and the interaction between electrode chemistry, contact formation and cell performance. The aim is to enable scalable, cost-effective metallisation while maintaining strong electrical performance.",
+      "topics": [
+        "Silver-lean screen printing",
+        "Aluminium contact engineering",
+        "Electrode materials and interfaces"
+      ],
+      "image": "research-metallisation.svg"
+    },
+    {
+      "id": "materials",
+      "index": "03",
+      "title": "AI-accelerated PV material discovery",
+      "short": "Combining modelling, data and experimental validation to discover promising next-generation photovoltaic materials.",
+      "detail": "We connect materials screening, physics-informed modelling and experimental characterisation. An ARENA-supported program explores new materials for next-generation silicon tandem photovoltaics and pathways from early discovery to manufacturable devices.",
+      "topics": [
+        "Materials informatics",
+        "Thin-film absorbers",
+        "Silicon tandem technologies"
+      ],
+      "image": "research-materials.svg"
+    },
+    {
+      "id": "reliability",
+      "index": "04",
+      "title": "Module materials and reliability",
+      "short": "Understanding materials, coatings and degradation mechanisms that determine solar module longevity.",
+      "detail": "Research spans antireflection and multifunctional glass coatings, module interfaces, UV-induced degradation, and long-term materials stability. The goal is to make efficient photovoltaic technologies robust in real operating environments.",
+      "topics": [
+        "Functional glass coatings",
+        "UV-induced degradation",
+        "Durable PV module materials"
+      ],
+      "image": "research-reliability.svg"
+    }
+  ],
+  "publications": [
+    {
+      "year": 2027,
+      "title": "Powder-dependent electrical and printing constraints on Ag substitution in Ag-Ni pastes for TOPCon rear metallization",
+      "authors": "L. Sun, X. Zhou, Y. Cheng, S. Deng, Z. Wang, Y. Zhou, Y. Zhang, F. Rougieux, Y. Huang, M. Green, N. Song",
+      "journal": "Solar Energy Materials and Solar Cells, 310, 114809",
+      "doi": "10.1016/j.solmat.2026.114809",
+      "topic": "Metallisation",
+      "type": "Journal article",
+      "note": "2027 journal issue; published online in October 2026",
+      "featured": true
+    },
+    {
+      "year": 2026,
+      "title": "Elucidating the NH2OH-Mediated Pathway for Photoelectrocatalytic C-N Coupling toward Solar-Driven Hexamethylenetetramine Synthesis",
+      "authors": "J. Liu, C. Han, J. A. Yuwono, et al.",
+      "journal": "Journal of the American Chemical Society, 148, 11779-11789",
+      "doi": "10.1021/jacs.5c20896",
+      "topic": "Solar-driven chemistry",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2026,
+      "title": "In-situ n-type doping by screen-printed aluminum paste for back contact silicon solar cells",
+      "authors": "L. Sun, Y. Zhang, Y. Xu, et al.",
+      "journal": "Solar Energy Materials and Solar Cells · 297",
+      "doi": "10.1016/j.solmat.2025.114126",
+      "topic": "Metallisation",
+      "featured": false,
+      "type": "Journal article"
+    },
+    {
+      "year": 2026,
+      "title": "Mitigating parasitic optical losses in bifacial TOPCon solar cells through localized thinning of polysilicon",
+      "authors": "Y. Cai, S. Deng, J. Huang, et al.",
+      "journal": "Solar Energy Materials and Solar Cells · 298",
+      "doi": "10.1016/j.solmat.2025.114147",
+      "topic": "Silicon cells",
+      "featured": false,
+      "type": "Journal article"
+    },
+    {
+      "year": 2026,
+      "title": "Simulation Insights Into Enhanced Emitter Contact Passivation via LECO on Industrial TOPCon Solar Cells",
+      "authors": "J. Xu, Y. Qin, Z. Zhang, et al.",
+      "journal": "Progress in Photovoltaics: Research and Applications · 34",
+      "doi": "10.1002/pip.70104",
+      "topic": "Silicon cells",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2026,
+      "title": "State-of-play of contending silicon photovoltaic technologies",
+      "authors": "M. A. Green, Z. Zhou, N. Song, et al.",
+      "journal": "Joule · 10",
+      "doi": "10.1016/j.joule.2025.102240",
+      "topic": "Silicon cells",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2026,
+      "title": "Toward silver-free back contact silicon solar cells: Dual-polarity screen-printed aluminum contacts on poly-Si/SiOₓ passivated contacts",
+      "authors": "Y. Cheng, Y. Zhang, L. Sun, et al.",
+      "journal": "Solar Energy Materials and Solar Cells · 306",
+      "doi": "10.1016/j.solmat.2026.114479",
+      "topic": "Metallisation",
+      "featured": true,
+      "type": "Journal article"
+    },
+    {
+      "year": 2026,
+      "title": "Ultraviolet-induced degradation mechanisms and mitigation strategies for silicon solar cells",
+      "authors": "Y. Zhou, M. U. Khan, S. Deng, et al.",
+      "journal": "Device · 101276",
+      "doi": "10.1016/j.device.2026.101276",
+      "topic": "Reliability",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2025,
+      "title": "Advancing the photoelectric performance of tube PECVD-based tunnel oxide passivating contact silicon solar cells by regulating the activated phosphorus concentration in polysilicon",
+      "authors": "F. Han, M. Liao, N. Lin, S. Deng, N. Song, et al.",
+      "journal": "Solar Energy Materials and Solar Cells, 290",
+      "doi": "10.1016/j.solmat.2025.113696",
+      "topic": "Silicon cells",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2025,
+      "title": "Influence of carbon incorporation on PECVD-deposited n+ polycrystalline silicon passivating contacts for high-efficiency solar cells",
+      "authors": "S. Deng, Z. Liu, A. Gentle, et al.",
+      "journal": "Solar Energy Materials and Solar Cells · 292",
+      "doi": "10.1016/j.solmat.2025.113824",
+      "topic": "Silicon cells",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2025,
+      "title": "Integration of aluminum contacts in TOPCon solar cells: A pathway to reduce silver usage",
+      "authors": "Y. Cheng, Y. Zhang, Y. Xu, et al.",
+      "journal": "Solar Energy Materials and Solar Cells · 285",
+      "doi": "10.1016/j.solmat.2025.113559",
+      "topic": "Metallisation",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2025,
+      "title": "Multifunctional coatings for solar module glass",
+      "authors": "N. Song, N. Chang, A. Gentle, et al.",
+      "journal": "Progress in Photovoltaics: Research and Applications · 33",
+      "doi": "10.1002/pip.3805",
+      "topic": "Reliability",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2025,
+      "title": "Revisiting Photovoltaic Module Antireflection Coatings: A Novel, Dense Sol–Gel Design to Address Long-Standing Durability Limitations",
+      "authors": "Y. Zeng, A. Gentle, R. Webster, et al.",
+      "journal": "Progress in Photovoltaics: Research and Applications · 33",
+      "doi": "10.1002/pip.3877",
+      "topic": "Reliability",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2025,
+      "title": "Silver-lean screen-printing metallisation for industrial TOPCon solar cells: Enabling an 80% reduction in silver consumption",
+      "authors": "Y. Zhang, S. Wang, L. Wang, et al.",
+      "journal": "Solar Energy Materials and Solar Cells · 288",
+      "doi": "10.1016/j.solmat.2025.113654",
+      "topic": "Metallisation",
+      "featured": true,
+      "type": "Journal article"
+    },
+    {
+      "year": 2025,
+      "title": "Temperature dependency of the optical properties of photovoltaic module component layers",
+      "authors": "S. M. F. Zhang, A. Gentle, M. Bilokur, N. Song, et al.",
+      "journal": "Solar Energy Materials and Solar Cells, 282",
+      "doi": "10.1016/j.solmat.2024.113389",
+      "topic": "Reliability",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2024,
+      "title": "Automatically Generated Datasets: Present and Potential Self-Cleaning Coating Materials",
+      "authors": "S. Wang, Y. Wan, N. Song, et al.",
+      "journal": "Scientific Data · 11",
+      "doi": "10.1038/s41597-024-02983-0",
+      "topic": "Materials discovery",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2024,
+      "title": "Cd-Free Pure Sulfide Kesterite Cu2ZnSnS4 Solar Cell with Over 800 mV Open-Circuit Voltage Enabled by Phase Evolution Intervention",
+      "authors": "A. Wang, J. Huang, J. Cong, et al.",
+      "journal": "Advanced Materials, 36",
+      "doi": "10.1002/adma.202307733",
+      "topic": "Solar cell materials",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2024,
+      "title": "Low-temperature fabrication of boron-doped amorphous silicon passivating contact as a local selective emitter for high-efficiency n-type TOPCon solar cells",
+      "authors": "H. Yu, W. Liu, H. Du, et al.",
+      "journal": "Nano Energy, 125",
+      "doi": "10.1016/j.nanoen.2024.109556",
+      "topic": "Silicon cells",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2024,
+      "title": "Mitigating parasitic absorption in Poly-Si contacts for TOPCon solar cells: A comprehensive review",
+      "authors": "S. Deng, Y. Cai, U. Römer, et al.",
+      "journal": "Solar Energy Materials and Solar Cells · 267",
+      "doi": "10.1016/j.solmat.2024.112704",
+      "topic": "Silicon cells",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2023,
+      "title": "Comparative durability study of commercial inner-pore antireflection coatings and alternative dense coatings",
+      "authors": "Y. Zeng, N. Song, S. Lim, et al.",
+      "journal": "Solar Energy Materials and Solar Cells, 251",
+      "doi": "10.1016/j.solmat.2022.112122",
+      "topic": "Reliability",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2023,
+      "title": "Strategies for minimizing induced thermomechanical stress in glass-glass PV modules with half cells identified using finite element modelling",
+      "authors": "P. C. Hsiao, Z. Wang, Y. Li, N. Song, et al.",
+      "journal": "Solar Energy, 255, 60-70",
+      "doi": "10.1016/j.solener.2023.03.020",
+      "topic": "Module reliability",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2023,
+      "title": "Use finite element modelling to characterise the stress evolution in Multi Busbar interconnected half-cell tiled modules after soldering and lamination",
+      "authors": "Z. Wang, P. C. Hsiao, N. Song, et al.",
+      "journal": "Solar Energy Materials and Solar Cells, 252, 112166",
+      "doi": "10.1016/j.solmat.2022.112166",
+      "topic": "Module reliability",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2022,
+      "title": "Multifunctional multilayer antireflection coatings for solar module glass",
+      "authors": "N. Song, Y. Zeng, Y. Jiang, A. Gentle, et al.",
+      "journal": "Asia Pacific Solar Research Conference 2022, Newcastle, Australia",
+      "url": "https://research.unsw.edu.au/people/dr-ning-song/publications?page=1",
+      "topic": "Module coatings",
+      "type": "Conference presentation",
+      "featured": false
+    },
+    {
+      "year": 2022,
+      "title": "Thin Film Deposition Technologies and Application in Photovoltaics",
+      "authors": "N. Song and S. Deng",
+      "journal": "In Thin Films - Deposition Methods and Applications, IntechOpen",
+      "doi": "10.5772/intechopen.108026",
+      "topic": "Thin films",
+      "type": "Book chapter",
+      "featured": false
+    },
+    {
+      "year": 2021,
+      "title": "Kinetics studies of thin film amorphous titanium niobium oxides for lithium ion battery anodes",
+      "authors": "C. A. Hall, Y. Jiang, P. A. Burr, et al.",
+      "journal": "Electrochimica Acta, 388",
+      "doi": "10.1016/j.electacta.2021.138544",
+      "topic": "Energy materials",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2021,
+      "title": "Modelling picosecond and nanosecond laser ablation for prediction of induced damage on textured SiNx/Si surfaces of Si solar cells",
+      "authors": "X. Shen, P. C. Hsiao, Z. Wang, M. Liu, B. Phua, N. Song, A. Stokes, A. Lennon",
+      "journal": "Progress in Photovoltaics: Research and Applications, 29, 1020-1033",
+      "doi": "10.1002/pip.3425",
+      "topic": "Silicon cells",
+      "type": "Journal article",
+      "featured": false
+    },
+    {
+      "year": 2021,
+      "title": "Multilayer Antireflection Coating on Solar Glass",
+      "authors": "N. Song, N. Chang, Y. Zeng, M. Green",
+      "journal": "31st International Photovoltaic Science and Engineering Conference, Sydney",
+      "url": "https://research.unsw.edu.au/people/dr-ning-song/publications?page=1",
+      "topic": "Module coatings",
+      "type": "Conference presentation",
+      "featured": false
+    },
+    {
+      "year": 2021,
+      "title": "Tuning the crystalline and optical properties of sputtered polysilicon carbide contacts",
+      "authors": "N. Song, C. Ng, U. Roemer, S. Deng, Y. Cai, F. Rougieux",
+      "journal": "31st International Photovoltaic Science and Engineering Conference, Sydney",
+      "url": "https://research.unsw.edu.au/people/dr-ning-song/publications?page=1",
+      "topic": "Silicon contacts",
+      "type": "Conference presentation",
+      "featured": false
+    }
+  ],
+  "news": [
+    {
+      "date": "28 AUG 2026",
+      "year": 2026,
+      "category": "Research funding",
+      "title": "AI-accelerated materials discovery for next-generation photovoltaics",
+      "summary": "An ARENA-supported UNSW project is developing an AI, modelling and experimental validation platform to accelerate new solar materials discovery.",
+      "url": "https://arena.gov.au/projects/ai-accelerated-pv-material-discovery/",
+      "source": "ARENA"
+    },
+    {
+      "date": "25 AUG 2026",
+      "year": 2026,
+      "category": "Publication",
+      "title": "New review examines UV-induced degradation in silicon solar cells",
+      "summary": "A review in Device brings together degradation mechanisms and mitigation strategies relevant to high-efficiency silicon photovoltaics.",
+      "url": "https://doi.org/10.1016/j.device.2026.101276",
+      "source": "Device"
+    },
+    {
+      "date": "10 JUN 2026",
+      "year": 2026,
+      "category": "In the media",
+      "title": "Screen-printed aluminium contacts open a route toward silver-free back-contact solar cells",
+      "summary": "pv magazine reports on research by UNSW and Trina Solar into dual-polarity aluminium contacts for back-contact cells.",
+      "url": "https://www.pv-magazine.com/2026/06/10/unsw-trina-solar-design-silver-free-back-contact-pv-cell-with-screen-printed-aluminum-contacts/",
+      "source": "pv magazine"
+    },
+    {
+      "date": "08 JAN 2026",
+      "year": 2026,
+      "category": "In the media",
+      "title": "Localised polysilicon thinning improves bifacial TOPCon performance",
+      "summary": "A study highlighted by pv magazine reports improved light utilisation through localised poly-Si thinning, with a champion cell efficiency of 25.10%.",
+      "url": "https://www.pv-magazine.com/2026/01/08/localized-polysilicon-thinning-improves-topcon-solar-cell-performance/",
+      "source": "pv magazine"
+    }
+  ]
+}
